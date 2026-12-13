@@ -1,0 +1,22 @@
+{
+  "idle_threshold_min": 10,
+  "return_wait_min": 3,
+  "rebuild_cooldown_min": 30,
+  "scheduled_push_times": ["17:00", "21:00"],
+  "exclude_foreground": [
+    "zoom.exe",
+    "Teams.exe",
+    "wemeetapp.exe",
+    "TencentMeeting.exe",
+    "PotPlayerMini64.exe",
+    "vlc.exe",
+    "mpv.exe",
+    "steam.exe"
+  ],
+  "push_on": "return",
+  "daemon_interval_min": 2,
+  "browser_types": ["edge", "chrome"],
+  "ai_tools": ["dsh", "codex", "claude"],
+  "log_dir": "data/logs",
+  "corrections_file": "data/corrections.json"
+}

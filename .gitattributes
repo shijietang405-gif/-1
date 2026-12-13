@@ -1,0 +1,5 @@
+# PowerShell 脚本必须保留 UTF-8 BOM，否则 Windows PowerShell 5.1 会按 ANSI 读取导致中文解析失败
+*.ps1 -text
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
